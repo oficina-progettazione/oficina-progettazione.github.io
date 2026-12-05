@@ -310,3 +310,4 @@ button[data-zoom]:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .ba-strip figure{margin:0;flex:0 0 auto;scroll-snap-align:start}
 .ba-strip img{display:block;height:clamp(240px,42vh,420px);width:auto}
 .ba-credits{font-size:11px;color:#999;margin-top:10px;max-width:90ch}
+.zone{margin:clamp(40px,7vh,80px) 0 clamp(50px,8vh,90px)!important;padding:0 clamp(16px,4.5vw,63px);font-size:.85rem;line-height:1.7;max-width:1000px;box-sizing:content-box}
