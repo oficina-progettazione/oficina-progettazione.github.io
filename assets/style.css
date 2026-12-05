@@ -313,3 +313,8 @@ button[data-zoom]:focus-visible{outline:2px solid var(--ink);outline-offset:3px}
 .zone{margin:clamp(40px,7vh,80px) 0 clamp(50px,8vh,90px)!important;padding:0 clamp(16px,4.5vw,63px);font-size:.85rem;line-height:1.7;max-width:1000px;box-sizing:content-box}
 .p-pairs figure img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .p-pairs figure.tall img{aspect-ratio:4/5}
+.lbl.sec{margin:clamp(40px,6vh,70px) clamp(16px,3.5vw,44px) 0;font-weight:700;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.p-row3{display:grid;grid-template-columns:repeat(3,1fr);gap:30px;padding:16px clamp(16px,3.5vw,44px) 0}
+.p-row3 figure{margin:0}.p-row3 img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.p-pairs+.lbl.sec,.p-row3+.lbl.sec{margin-top:clamp(40px,6vh,70px)}
+@media (max-width:600px){.p-row3{grid-template-columns:1fr;gap:10px}}
